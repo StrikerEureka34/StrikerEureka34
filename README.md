@@ -1,73 +1,47 @@
-<div align="center">
-
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=false&width=560&height=80&lines=ayush%40github+~+%24+whoami;dev+tooling+%2B+automation+%7C+ML+%2F+CV" alt="typing" />
-
-</div>
-
-<h1 align="center">Ayush Kumar</h1>
-
-<p align="center">Developer tooling and automation &nbsp;&#183;&nbsp; ML &amp; computer vision</p>
-
 <p align="center">
-  B.Tech CS (AI &amp; ML) @ <strong>MIT Manipal</strong> &nbsp;&#183;&nbsp; B.S. Data Science @ <strong>IIT Madras</strong>
+  <img src="https://raw.githubusercontent.com/StrikerEureka34/StrikerEureka34/output/tree.svg" width="100%" alt="Animated winter scene that changes every day. A Christmas tree drawn as a git graph loses its lights, Santa pulls up behind it with a new bulb, and the terminal runs git checkout -b 2027 under fireworks." />
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/ayush-kumar-607a382a5"><img src="https://img.shields.io/badge/-ayush--kumar-0A66C2?style=flat&logo=linkedin&logoColor=white"/></a>&nbsp;
-  <a href="mailto:nayush2001@gmail.com"><img src="https://img.shields.io/badge/-nayush2001-EA4335?style=flat&logo=gmail&logoColor=white"/></a>&nbsp;
-  <a href="https://github.com/StrikerEureka34"><img src="https://img.shields.io/badge/-StrikerEureka34-181717?style=flat&logo=github&logoColor=white"/></a>
+  <strong>I break things on purpose, work out why, then fix them.</strong><br/>
+  krkn-chaos (CNCF) &nbsp;&#183;&nbsp; MIT Manipal<br/>
+  <a href="https://linkedin.com/in/ayush-kumar-607a382a5">LinkedIn</a> &nbsp;&#183;&nbsp; <a href="mailto:nayush2001@gmail.com">Email</a>
 </p>
 
-<br/>
+### `$ ls under-the-tree/`
 
-### `$ ls open-source/`
+🎁 **[krkn docs sync bot](https://github.com/krkn-chaos/docsync-bot)** &nbsp;<samp>Python · GitHub Agentic Workflows · LLM</samp><br/>
+Keeps the docs of a CNCF chaos-testing tool in step with its code.
 
-**[krkn-docs-bot](https://github.com/StrikerEureka34/krkn-docs-bot)**, LFX Mentee, CNCF / krkn-chaos (Jun 2026 to present)
-Automated Documentation Sync Bot: a GitHub Action plus LLM agent that turns a merged upstream PR into a draft docs PR. Mentored by Red Hat engineers on the krkn-chaos team, 54+ PRs merged upstream so far.
+- When a setting changes in the code, it updates the matching docs table and opens a pull request.
+- Names, types and defaults are read straight from the code. The LLM only fills in missing descriptions, and any number it makes up is flagged for the reviewer.
+- 34 of its 53 pull requests are merged, backed by 370+ tests.
 
-**[kubeedge-edge-llm-inference-demo](https://github.com/StrikerEureka34/kubeedge-edge-llm-inference-demo)**
-Edge native LLM inference demo built for KubeEdge (CNCF).
+🎁 **[Back-propagandist](https://github.com/StrikerEureka34/Back-propagandist)** &nbsp;<samp>Python · LangGraph · krkn · Kubernetes · Prometheus</samp><br/>
+Breaks a 20-service demo shop on purpose, then explains what went wrong. Won the Bosch (BGSW) AI Innovation Hackathon as a team.
 
-<br/>
+- Four AI agents plan the tests, explain the damage, suggest fixes and write the report.
+- A person approves every fault, and a kill switch stops it if things go too far (2.6 s in our test).
+- In one live run, breaking shipping made 20 of 22 checkouts fail.
 
-### `$ ls research + projects/`
+🎁 **RehabAi** `private prototype` &nbsp;<samp>Kotlin · Jetpack Compose · CameraX · ML Kit</samp><br/>
+Coaches home physio exercises through an Android phone's camera.
 
-**[Automatic-Expense-Tracker](https://github.com/StrikerEureka34/Automatic-Expense-Tracker)**
-- Captures spend with no manual entry: a WorkManager background job reads GPay/PhonePe/Paytm notifications and receipt images, OCR      and a vision-LLM extract merchant, total and date into SQLite, and a regex fallback takes over below 30% confidence.
-
-**[RehabAi](https://github.com/StrikerEureka34/RehabAi)**
-- APython/Flask backend serves MoveNet 17-keypoint pose analysis through a custom state machine for joint angles and movement phase;
-  a native Kotlin/Jetpack Compose Android client, built MVVM with a repository layer, runs ML Kit detection on device.
-- Tuned for safety over latency: conservative thresholds, 40-frame smoothing, feedback capped at one per 1000ms.
-  In beta with physiotherapists.
-
-**[Dynamic-Keystrokes-Pure-ML-Approach](https://github.com/StrikerEureka34/Dynamic-Keystrokes-Pure-ML-Approach)**
-- Adversarial robustness benchmark for keystroke dynamics authentication, built during a research internship at IIT Jodhpur.
-- This is version-1, current version is strictly confidential untill paper is published in TIFS(Q1 Journal)
-
-**[3D-Object-Classification](https://github.com/StrikerEureka34/3D-Object-Classification)**
-- 3D deep learning on the ModelNet40 dataset.
-
-
-<br/>
+- Counts reps against each patient's own range of motion, set by their therapist.
+- When a rep doesn't count, it replays it next to the pose that would have.
+- Runs entirely on the phone, with no server.
 
 ### `$ watch contributions`
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/StrikerEureka34/StrikerEureka34/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/StrikerEureka34/StrikerEureka34/output/github-contribution-grid-snake.svg" alt="snake" />
-  </picture>
-</div>
-
-<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/StrikerEureka34/StrikerEureka34/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/StrikerEureka34/StrikerEureka34/output/github-contribution-grid-snake.svg" width="100%" alt="A red snake eating my contribution graph" />
+</picture>
 
 ### `$ cat skills.txt`
 
-Python, Go, PyTorch, OpenCV, GitHub Actions, Docker, Kubernetes, AWS
+<samp>Python, Kotlin, Go, SQL, PyTorch, LangGraph, Kubernetes, Docker, Prometheus, GitHub Actions, AWS</samp>
 
-<br/>
+### `$ tail notes.log`
 
-<div align="center">
-  <sub>Currently: LFX Mentee at CNCF / krkn-chaos, and Software Engineering Intern at Kenvue.</sub>
-</div>
+> <samp><b>2026-12-31</b> &nbsp;tough year in parts. grateful for the people who let me break their clusters and learn out loud.</samp>
