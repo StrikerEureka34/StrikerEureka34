@@ -34,8 +34,8 @@ Coaches home physio exercises through an Android phone's camera.
 ### `$ watch contributions`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/StrikerEureka34/StrikerEureka34/output/github-contribution-grid-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/StrikerEureka34/StrikerEureka34/output/github-contribution-grid-snake.svg" width="100%" alt="A red snake eating my contribution graph" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/StrikerEureka34/StrikerEureka34/output/space-shooter-dark.svg" />
+  <img src="https://raw.githubusercontent.com/StrikerEureka34/StrikerEureka34/output/space-shooter.svg" width="100%" alt="A red spaceship shooting down my contributions" />
 </picture>
 
 ### `$ cat skills.txt`
