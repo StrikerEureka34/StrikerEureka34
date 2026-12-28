@@ -1,4 +1,4 @@
-name: Generate Snake
+name: Draw profile
 
 on:
   schedule:
@@ -10,12 +10,13 @@ on:
       - main
 
 jobs:
-  generate:
+  draw:
     runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v7
+
       - name: Draw today's tree
         run: |
           python3 tree.py check
@@ -23,18 +24,18 @@ jobs:
           python3 tree.py dist/tree.svg
         env:
           TZ: Asia/Kolkata
-      - uses: Platane/snk@v3
+
+      - name: Draw the space shooter
+        uses: qwerty-ll/CustomizeYouProfile@7dd17327971253975fe57455d189209b510e03fc # v1.4.0
         with:
-          github_user_name: StrikerEureka34
-          outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=#d3303a&color_dots=#ebedf0,#a9dcc3,#2f9d6d,#e6b23c,#c98a00
-            dist/github-contribution-grid-snake-dark.svg?color_snake=#ff5a5f&color_dots=#161b22,#14563f,#1f9d6a,#e0a93a,#ffd76a
-      - name: Stop here if a drawing is missing or has the wrong colours
-        run: |
-          ls -l dist
-          grep -q '<svg' dist/tree.svg
-          grep -q '#d3303a' dist/github-contribution-grid-snake.svg
-          grep -q '#ff5a5f' dist/github-contribution-grid-snake-dark.svg
+          effects: space-shooter
+          output-dir: dist
+          update-readme: "false"
+          commit: "false"
+
+      - name: Give the space shooter my colours
+        run: python3 shooter.py dist
+
       - uses: crazy-max/ghaction-github-pages@v3
         if: github.event_name != 'pull_request'
         with:
